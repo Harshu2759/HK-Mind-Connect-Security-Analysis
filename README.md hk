@@ -1,0 +1,42 @@
+# HK Mind Connect – Security Analysis
+
+## Project Overview
+HK Mind Connect is a web-based psychometric assessment platform developed for the Helen Keller Institute.
+
+The platform manages:
+- Client registration and profiles
+- Psychometric assessments
+- Assessment reports and results
+- Therapist and client management
+- Appointment management
+- Role-based user access
+
+## Security Vulnerability Analyzed
+
+### Broken Access Control (IDOR)
+
+**Description:**
+
+Insecure Direct Object Reference (IDOR) is a type of Broken Access Control vulnerability where an attacker may manipulate object identifiers in URLs or API requests to attempt to access another user's confidential information.
+
+### Potential Attack Scenario
+An authenticated user attempts to modify a client or assessment record ID in an API request to access another client's information.
+
+### Technology Stack
+- WordPress
+- PHP
+- REST API
+- MySQL / Database management
+- Role-Based Access Control (RBAC)
+
+### Security Mitigation
+- Implement role-based access control.
+- Verify user permissions on the server side.
+- Validate record ownership before returning data.
+- Restrict unauthorized REST API requests.
+- Protect confidential client assessment records.
+
+### Learning Outcomes
+This project helped me understand web application security, API authorization, access control mechanisms, and data privacy protection.
+
+**Note:** This repository documents security analysis and mitigation approaches. Actual vulnerability exploitation and remediation should only be claimed when verified through testing.
